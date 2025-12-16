@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\bin\Debug\net8.0\Dodatkova11.exe
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\bin\Debug\net8.0\Dodatkova11.deps.json
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\bin\Debug\net8.0\Dodatkova11.runtimeconfig.json
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\bin\Debug\net8.0\Dodatkova11.dll
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\bin\Debug\net8.0\Dodatkova11.pdb
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\obj\Debug\net8.0\Dodatkova11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\obj\Debug\net8.0\Dodatkova11.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\obj\Debug\net8.0\Dodatkova11.AssemblyInfo.cs
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\obj\Debug\net8.0\Dodatkova11.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\obj\Debug\net8.0\Dodatkova11.sourcelink.json
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\obj\Debug\net8.0\Dodatkova11.dll
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\obj\Debug\net8.0\refint\Dodatkova11.dll
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\obj\Debug\net8.0\Dodatkova11.pdb
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\obj\Debug\net8.0\Dodatkova11.genruntimeconfig.cache
+C:\Users\User\Desktop\Кпп\Laboratorna11\Dodatkova11\obj\Debug\net8.0\ref\Dodatkova11.dll
